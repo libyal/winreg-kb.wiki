@@ -40,7 +40,7 @@ Values:
 | FolderHistory | | Contains a list of UTF-16 little-endian encoded strings with an end-of-string character
 | ListMode | |
 | Panels | |
-| PanelPath# | | Where # is a numeric value e.g. 0 or 1 <br> Contains an UTF-16 little-endian encoded string
+| PanelPath# | | Where # is a numeric value e.g. 0 or 1 + Contains an UTF-16 little-endian encoded string
 | Position | |
 |===
 
