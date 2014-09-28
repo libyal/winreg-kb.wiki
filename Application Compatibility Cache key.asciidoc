@@ -163,8 +163,8 @@ The Windows Vista 64-bit application compat cache entry is 32 bytes of size and 
 
 *Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
 
-== Windows 7 and {{{ 2008 R2 }}} ==
-Windows 7 and {{{ 2008 R2 }}} store the application compatibility cache in the value: AppCompatCache
+== Windows 7 and 2008 R2 ==
+Windows 7 and 2008 R2 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
 
