@@ -106,7 +106,7 @@ RecoveryDialog
 RestartDialog
 ----
 
-= Hangs sub key ==
+== Hangs sub key ==
 *TODO*
 
 [options="header"]
