@@ -25,6 +25,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\AppCompatCac
 Windows XP stores the application compatibility cache in the value: AppCompatCache.
 
 The value data consists of:
+
 * header
 * array of cache entries (suggested that the maximum is 92)
 
@@ -62,6 +63,7 @@ The Windows XP 32-bit application compat cache entry is 552 bytes of size and co
 Windows 2003 stores the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
+
 * header
 * array of cache entries (suggested that the maximum is 512)
 * string data
@@ -111,6 +113,7 @@ The Windows 2003 64-bit application compat cache entry is 32 bytes of size and c
 Windows Vista and 2008 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
+
 * header
 * array of cache entries (suggested that the maximum is 1024)
 * string data
@@ -164,6 +167,7 @@ The Windows Vista 64-bit application compat cache entry is 32 bytes of size and 
 Windows 7 and {{{ 2008 R2 }}} store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
+
 * header
 * array of cache entries (suggested that the maximum is 1024)
 * data
@@ -221,6 +225,7 @@ The Windows 7 64-bit application compat cache entry is 48 bytes of size and cons
 Windows 8 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
+
 * header
 * array of cache entries
 
