@@ -339,3 +339,4 @@ Contains a FILETIME
 
 = External Links =
 * https://dl.mandiant.com/EE/library/Whitepaper_ShimCacheParser.pdf[Leveraging the Application Compatibility Cache in Forensic Investigations], by Andrew Davis, 2012
+
