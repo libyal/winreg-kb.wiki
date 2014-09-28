@@ -42,7 +42,8 @@ The Windows XP application compat cache header is 400 bytes of size and consists
 | 8 | 4 | | Unknown (number of header array entries?)
 | 12 | 4 | 0x00000000 | Unknown, empty values
 | 16 | ... | | Array of 32-bit values
-| ... | ... | | Unknown (padding?) + Contains 0-byte values
+| ... | ... | | Unknown (padding?) +
+Contains 0-byte values
 |===
 
 === Windows XP 32-bit application compat cache entry ===
@@ -51,10 +52,14 @@ The Windows XP 32-bit application compat cache entry is 552 bytes of size and co
 [options="header"]
 |===
 | Offset | Size | Value | Description
-| 0 | 2 x ( MAX_PATH + 4 ) = 528 | | Path + UTF-16 little-endian string with end-of-character + Note that the unused bytes can contain remnant data
-| 528 | 8 | | Last modification time + Contains a FILETIME
+| 0 | 2 x ( MAX_PATH + 4 ) = 528 | | Path +
+UTF-16 little-endian string with end-of-character +
+Note that the unused bytes can contain remnant data
+| 528 | 8 | | Last modification time +
+Contains a FILETIME
 | 536 | 8 | | File size
-| 544 | 8 | | Last update time + Contains a FILETIME
+| 544 | 8 | | Last update time +
+Contains a FILETIME
 |===
 
 *Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
@@ -86,8 +91,10 @@ The Windows 2003 32-bit application compat cache entry is 24 bytes of size and c
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
 | 2 | 2 | | Maximum path size
-| 4 | 4 | | Path offset + The offset value is relative to the start of the header
-| 8 | 8 | | Last modification time + Contains a FILETIME
+| 4 | 4 | | Path offset +
+The offset value is relative to the start of the header
+| 8 | 8 | | Last modification time +
+Contains a FILETIME
 | 16 | 8 | | File size
 |===
 
@@ -102,8 +109,10 @@ The Windows 2003 64-bit application compat cache entry is 32 bytes of size and c
 | 0 | 2 | | Path size
 | 2 | 2 | | Maximum path size
 | 4 | 4 | | Unknown (padding)
-| 8 | 8 | | Path offset + The offset value is relative to the start of the header
-| 16 | 8 | | Last modification time + Contains a FILETIME
+| 8 | 8 | | Path offset +
+The offset value is relative to the start of the header
+| 16 | 8 | | Last modification time +
+Contains a FILETIME
 | 24 | 8 | | File size
 |===
 
@@ -138,8 +147,10 @@ The Windows Vista 32-bit application compat cache entry is 24 bytes of size and 
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
 | 2 | 2 | | Maximum path size
-| 4 | 4 | | Path offset + The offset value is relative to the start of the header
-| 8 | 8 | | Last modification time + Contains a FILETIME
+| 4 | 4 | | Path offset +
+The offset value is relative to the start of the header
+| 8 | 8 | | Last modification time +
+Contains a FILETIME
 | 16 | 4 | | Insertion flags
 | 20 | 4 | | Shim flags
 |===
@@ -155,8 +166,10 @@ The Windows Vista 64-bit application compat cache entry is 32 bytes of size and 
 | 0 | 2 | | Path size
 | 2 | 2 | | Maximum path size
 | 4 | 4 | | Unknown (padding)
-| 8 | 8 | | Path offset + The offset value is relative to the start of the header
-| 16 | 8 | | Last modification time + Contains a FILETIME
+| 8 | 8 | | Path offset +
+The offset value is relative to the start of the header
+| 16 | 8 | | Last modification time +
+Contains a FILETIME
 | 16 | 4 | | Insertion flags
 | 20 | 4 | | Shim flags
 |===
@@ -190,14 +203,19 @@ The Windows 7 32-bit application compat cache entry is 32 bytes of size and cons
 [options="header"]
 |===
 | Offset | Size | Value | Description
-| 0 | 2 | | Path size + The byte of the path without the end-of-string character
-| 2 | 2 | | Maximum path size + The byte of the path with the end-of-string character
-| 4 | 4 | | Path offset + The offset value is relative to the start of the header
-| 8 | 8 | | Last modification time + Contains a FILETIME
+| 0 | 2 | | Path size +
+The byte of the path without the end-of-string character
+| 2 | 2 | | Maximum path size +
+The byte of the path with the end-of-string character
+| 4 | 4 | | Path offset +
+The offset value is relative to the start of the header
+| 8 | 8 | | Last modification time +
+Contains a FILETIME
 | 16 | 4 | | Insertion flags
 | 20 | 4 | | Shim flags
 | 24 | 4 | | Data size
-| 28 | 4 | | Data offset + The offset value is relative to the start of the header
+| 28 | 4 | | Data offset +
+The offset value is relative to the start of the header
 |===
 
 *Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
@@ -208,15 +226,20 @@ The Windows 7 64-bit application compat cache entry is 48 bytes of size and cons
 [options="header"]
 |===
 | Offset | Size | Value | Description
-| 0 | 2 | | Path size + The byte of the path without the end-of-string character
-| 2 | 2 | | Maximum path size + The byte of the path with the end-of-string character
+| 0 | 2 | | Path size +
+The byte of the path without the end-of-string character
+| 2 | 2 | | Maximum path size +
+The byte of the path with the end-of-string character
 | 4 | 4 | | Unknown (padding)
-| 8 | 8 | | Path offset + The offset value is relative to the start of the header
-| 16 | 8 | | Last modification time + Contains a FILETIME
+| 8 | 8 | | Path offset +
+The offset value is relative to the start of the header
+| 16 | 8 | | Last modification time +
+Contains a FILETIME
 | 24 | 4 | | Insertion flags
 | 28 | 4 | | Shim flags
 | 32 | 8 | | Data size
-| 40 | 8 | | Data offset + The offset value is relative to the start of the header
+| 40 | 8 | | Data offset +
+The offset value is relative to the start of the header
 |===
 
 *Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
@@ -248,12 +271,15 @@ The Windows 8.0 application compat cache entry is variable bytes of size and con
 | Offset | Size | Value | Description
 | 0 | 4 | "00ts" | Signature
 | 4 | 4 | | Unknown
-| 8 | 4 | | Cache entry data size + The size of the cache entry without the first 12 bytes
+| 8 | 4 | | Cache entry data size +
+The size of the cache entry without the first 12 bytes
 | 12 | 2 | | Path size
-| 14 | ... | | Path + UTF-16 little-endian string without end-of-character
+| 14 | ... | | Path +
+UTF-16 little-endian string without end-of-character
 | ... | 4 | | Unknown (Insertion flags?)
 | ... | 4 | | Unknown (Shim flags?)
-| ... | 8 | | Last modification time + Contains a FILETIME
+| ... | 8 | | Last modification time +
+Contains a FILETIME
 | ... | 4 | | Data size
 | ... | ... | | Data
 |===
@@ -268,13 +294,16 @@ The Windows 8.1 application compat cache entry is variable bytes of size and con
 | Offset | Size | Value | Description
 | 0 | 4 | "10ts" | Signature
 | 4 | 4 | | Unknown
-| 8 | 4 | | Cache entry data size + The size of the cache entry without the first 12 bytes
+| 8 | 4 | | Cache entry data size +
+The size of the cache entry without the first 12 bytes
 | 12 | 2 | | Path size
-| 14 | ... | | Path + UTF-16 little-endian string without end-of-character
+| 14 | ... | | Path +
+UTF-16 little-endian string without end-of-character
 | ... | 4 | | Unknown (Insertion flags?)
 | ... | 4 | | Unknown (Shim flags?)
 | ... | 2 | | Unknown
-| ... | 8 | | Last modification time + Contains a FILETIME
+| ... | 8 | | Last modification time +
+Contains a FILETIME
 | ... | 4 | | Data size
 | ... | ... | | Data
 |===
