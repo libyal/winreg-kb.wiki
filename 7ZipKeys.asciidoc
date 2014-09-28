@@ -1,16 +1,14 @@
-**TODO just some notes for now**
+*NOTE this page largely contains some notes for now*
 
 = 7-Zip key =
+The 7-Zip uses the following Windows Registry key to store various user specific information.
 
 [source]
 ----
 HKEY_CURRENT_USER\Software\7-Zip
 ----
 
-It can be found in the NTUSER.DAT Registry file.
-
 Sub keys:
-
 [options="header"]
 |===
 | Name | Description
@@ -18,7 +16,6 @@ Sub keys:
 |===
 
 Values:
-
 [options="header"]
 |===
 | Value | Data type | Description
