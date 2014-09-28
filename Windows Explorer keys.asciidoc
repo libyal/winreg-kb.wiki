@@ -73,7 +73,7 @@ Has a LocalizedString value with the following data:
 @%SystemRoot%\system32\SHELL32.dll,-9227
 ----
 
-Which is the [MUIForm MUI Form] for "My Documents".
+Which is the https://github.com/libyal/winreg-kb/wiki/MUI-form[MUI Form] for "My Documents".
 
 = Folder Redirection Keys =
 Folders that can be redirected:
