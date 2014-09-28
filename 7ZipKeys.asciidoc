@@ -3,9 +3,9 @@
 = 7-Zip key =
 
 [source]
----
+----
 HKEY_CURRENT_USER\Software\7-Zip
----
+----
 
 It can be found in the NTUSER.DAT Registry file.
 
