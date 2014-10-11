@@ -4,6 +4,7 @@ The Windows Registry contains various Most Recently Updated (MRU) keys, both use
 
 = Most recently updated (MRU) keys
 There are multiple variants of Most recently updated (MRU) keys, like:
+
 * Keys with a MRUList value
 * Keys with a MRUListEx value
 * BagMRU key
@@ -121,18 +122,20 @@ The first Shell Item is empty if not set.
 The values in the BagMRU and sub keys are also referred to as "shellbags".
 
 BagMRU keys as of XP (stored in NTUSER.DAT)
-```
+
+....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\BagMRU
 HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\BagMRU
-```
+....
 
 Additional BagMRU keys as of Vista (stored in USRCLASS.DAT)
-```
+
+....
 HKEY_CURRENT_USER\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\BagMRU
 HKEY_CURRENT_USER\Software\Classes\Local Settings\Software\Microsoft\Windows\ShellNoRoam\BagMRU
 HKEY_CURRENT_USER\Software\Classes\Wow6432Node\Local Settings\Software\Microsoft\Windows\Shell\BagMRU
 HKEY_CURRENT_USER\Software\Classes\Wow6432Node\Local Settings\Software\Microsoft\Windows\ShellNoRoam\BagMRU
-```
+....
 
 The BagMRU sub keys form a hierarchy similar to a folder structure.
 
@@ -144,8 +147,7 @@ Values:
 | NodeSlot | REG_DWORD | Contains the node slot index number (also referred to as bag number) +
 This number corresponds to the sub key name the corresponding Bags sub key. +
 E.g. bag number 1 in HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\BagMRU relates to the Bags sub key HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Bags\1
-| NodeSlots | | +
-Only present in the root BagMRU key.
+| NodeSlots | | Only present in the root BagMRU key.
 | MRUListEx | REG_BINARY | Contains a list of the most recently updated (MRU) items. +
 Consists of an array of 4-byte little-endian values. +
 The first value represents the most recently updated item, the second the second recently updated item and so forth. The last value indicates the end of the list and should be -1 (0xffffffff).
@@ -156,9 +158,10 @@ Contains a shell item
 
 == Bag number shell sub key
 The numbered sub keys of the Bags key have a Shell sub key e.g.
-```
+
+....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Bags\1\Shell
-```
+....
 
 This key contains various values:
 
@@ -199,7 +202,7 @@ This key contains various values:
 | HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Wallpaper\MRU | XP, 2003 | Most recently used wallpapers
 |===
 
-```
+....
 00000000  43 00 3a 00 5c 00 57 00  49 00 4e 00 44 00 4f 00  |C.:.\.W.I.N.D.O.|
 00000010  57 00 53 00 5c 00 42 00  6c 00 75 00 65 00 20 00  |W.S.\.B.l.u.e. .|
 00000020  4c 00 61 00 63 00 65 00  20 00 31 00 36 00 2e 00  |L.a.c.e. .1.6...|
@@ -234,13 +237,13 @@ This key contains various values:
 000001f0  00 d0 fd 7f 00 00 00 00  be 20 08 00 01 00 00 00  |......... ......|
 00000200  e0 dc 0b 00 08 00 00 00  30 00 00 00 30 00 00 00  |........0...0...|
 00000210  00 60 a9 0f c6 f2 c2 01                           |.`......|
-```
+....
 
 == MSDN WebBrowser MRU
 
-```
+....
 HKEY_CURRENT_USER\Software\Microsoft\MSDN\9.0\WebBrowser\MRU\
-```
+....
 
 [cols="1,1,5",options="header"]
 |===
@@ -250,18 +253,20 @@ HKEY_CURRENT_USER\Software\Microsoft\MSDN\9.0\WebBrowser\MRU\
 
 == TODO
 MRUList
-```
+
+....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MRU
-```
+....
 
 *TODO: Describe BagMRU separately*
 
 MRUListEx, Vista
-```
-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\CIDSizeMRU
-```
 
-```
+....
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\CIDSizeMRU
+....
+
+....
 00000000  66 00 69 00 72 00 65 00  66 00 6f 00 78 00 2e 00  |f.i.r.e.f.o.x...|
 00000010  65 00 78 00 65 00 00 00  00 00 00 00 00 00 00 00  |e.x.e...........|
 00000020  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
@@ -271,12 +276,13 @@ HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\CI
 00000220  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
 00000230  00 00 00 00 00 00 00 00  1a 00 00 00 27 00 00 00  |............'...|
 00000240  7c 02 00 00 d6 00 00 00  00 00 00 00 00 00 00 00  |...............|
-```
+....
 
 MRUListEx
-```
+
+....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\FirstFolder
-```
+....
 
 Contains an UTF-16 little-endian formatted string.
 
