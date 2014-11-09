@@ -1,27 +1,25 @@
-= Application Compatibility Cache Key =
-*TODO add some description*
+== Application Compatibility Cache Key
+[yellow-background]*TODO add some description*
 
-The Application Compatibility Cache (or Shim Cache) seems to have been introduced in Windows 2000.
-The format is significantly different between the different versions of Windows.
-It can be found in the Registry key:
+The Application Compatibility Cache (or Shim Cache) seems to have been 
+introduced in Windows 2000. The format is significantly different between the 
+different versions of Windows. It can be found in the Registry key:
 
 In Windows 2000 and XP:
-[source]
-----
+....
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\AppCompatibility
-----
+....
 
 In Windows 2003 and later:
-[source]
-----
+....
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\AppCompatCache
-----
+....
 
-== Windows 2000 ==
+=== Windows 2000
 
-*TODO describe sub values*
+[yellow-background]*TODO describe sub values*
 
-== Windows XP ==
+=== Windows XP
 Windows XP stores the application compatibility cache in the value: AppCompatCache.
 
 The value data consists of:
@@ -29,12 +27,13 @@ The value data consists of:
 * header
 * array of cache entries (suggested that the maximum is 92)
 
-Note that 64-bit versions of Windows XP will use the Windows 2003 64-bit format.
+[NOTE]
+64-bit versions of Windows XP will use the Windows 2003 64-bit format.
 
-=== Windows XP application compat cache header ===
+==== Windows XP application compat cache header
 The Windows XP application compat cache header is 400 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | 0xef, 0xbe, 0xad, 0xde | Signature
@@ -46,10 +45,10 @@ The Windows XP application compat cache header is 400 bytes of size and consists
 Contains 0-byte values
 |===
 
-=== Windows XP 32-bit application compat cache entry ===
+==== Windows XP 32-bit application compat cache entry
 The Windows XP 32-bit application compat cache entry is 552 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 x ( MAX_PATH + 4 ) = 528 | | Path +
@@ -62,9 +61,12 @@ Contains a FILETIME
 Contains a FILETIME
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-== Windows 2003 ==
+=== Windows 2003
 Windows 2003 stores the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
@@ -73,20 +75,20 @@ The value data consists of:
 * array of cache entries (suggested that the maximum is 512)
 * string data
 
-=== Windows 2003 application compat cache header ===
+==== Windows 2003 application compat cache header
 The Windows 2003 application compat cache header is 8 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | 0xfe, 0x0f, 0xdc, 0xba | Signature
 | 4 | 4 | | Number of cached entries
 |===
 
-=== Windows 2003 32-bit application compat cache entry ===
+==== Windows 2003 32-bit application compat cache entry
 The Windows 2003 32-bit application compat cache entry is 24 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
@@ -98,12 +100,15 @@ Contains a FILETIME
 | 16 | 8 | | File size
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-=== Windows 2003 64-bit application compat cache entry ===
+==== Windows 2003 64-bit application compat cache entry
 The Windows 2003 64-bit application compat cache entry is 32 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
@@ -116,9 +121,12 @@ Contains a FILETIME
 | 24 | 8 | | File size
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-== Windows Vista and 2008 ==
+=== Windows Vista and 2008
 Windows Vista and 2008 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
@@ -127,22 +135,23 @@ The value data consists of:
 * array of cache entries (suggested that the maximum is 1024)
 * string data
 
-*Note that if the cache is empty it will only consists of a header.*
+[NOTE]
+If the cache is empty it will only consists of a header.
  
-=== Windows Vista application compat cache header ===
+==== Windows Vista application compat cache header
 The Windows Vista application compat cache header is 8 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | 0xfe, 0x0f, 0xdc, 0xba | Signature
 | 4 | 4 | | Number of cached entries
 |===
 
-=== Windows Vista 32-bit application compat cache entry ===
+==== Windows Vista 32-bit application compat cache entry
 The Windows Vista 32-bit application compat cache entry is 24 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
@@ -155,12 +164,15 @@ Contains a FILETIME
 | 20 | 4 | | Shim flags
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-=== Windows Vista 64-bit application compat cache entry ===
+==== Windows Vista 64-bit application compat cache entry
 The Windows Vista 64-bit application compat cache entry is 32 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size
@@ -174,9 +186,12 @@ Contains a FILETIME
 | 20 | 4 | | Shim flags
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-== Windows 7 and 2008 R2 ==
+=== Windows 7 and 2008 R2
 Windows 7 and 2008 R2 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
@@ -186,10 +201,10 @@ The value data consists of:
 * data
 * string data
 
-=== Windows 7 application compat cache header ===
+==== Windows 7 application compat cache header
 The Windows 7 application compat cache header is 128 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | 0xee, 0x0f, 0xdc, 0xba | Signature
@@ -197,10 +212,10 @@ The Windows 7 application compat cache header is 128 bytes of size and consists 
 | 8 | 120 | | Unknown (cache statistics?)
 |===
 
-=== Windows 7 32-bit application compat cache entry ===
+==== Windows 7 32-bit application compat cache entry
 The Windows 7 32-bit application compat cache entry is 32 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size +
@@ -218,12 +233,15 @@ Contains a FILETIME
 The offset value is relative to the start of the header
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-=== Windows 7 64-bit application compat cache entry ===
+==== Windows 7 64-bit application compat cache entry
 The Windows 7 64-bit application compat cache entry is 48 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 2 | | Path size +
@@ -242,9 +260,12 @@ Contains a FILETIME
 The offset value is relative to the start of the header
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-== Windows 8 ==
+=== Windows 8
 Windows 8 store the application compatibility cache in the value: AppCompatCache
 
 The value data consists of:
@@ -252,10 +273,10 @@ The value data consists of:
 * header
 * array of cache entries
 
-=== Windows 8 application compat cache header ===
+==== Windows 8 application compat cache header
 The Windows 8 application compat cache header is 128 bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | 128 | Header size
@@ -263,10 +284,10 @@ The Windows 8 application compat cache header is 128 bytes of size and consists 
 | 8 | 120 | | Unknown
 |===
 
-=== Windows 8.0 application compat cache entry ===
+==== Windows 8.0 application compat cache entry
 The Windows 8.0 application compat cache entry is variable bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | "00ts" | Signature
@@ -284,12 +305,15 @@ Contains a FILETIME
 | ... | ... | | Data
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-=== Windows 8.1 application compat cache entry ===
+==== Windows 8.1 application compat cache entry
 The Windows 8.1 application compat cache entry is variable bytes of size and consists of:
 
-[options="header"]
+[cols="1,1,1,5",options="header"]
 |===
 | Offset | Size | Value | Description
 | 0 | 4 | "10ts" | Signature
@@ -308,12 +332,15 @@ Contains a FILETIME
 | ... | ... | | Data
 |===
 
-*Note that the last modification time applies to that of the file e.g. for NTFS this is the last modified time of the file as stored in the $STANDARD_INFORMATION attribute.*
+[NOTE]
+The last modification time applies to that of the file e.g. for NTFS this is 
+the last modified time of the file as stored in the $STANDARD_INFORMATION 
+attribute.
 
-== Insertion flags ==
-*TODO describe*
+=== Insertion flags
+[yellow-background]*TODO describe*
 
-[options="header"]
+[cols="1,1,5",options="header"]
 |===
 | Value | Identifier | Description
 | 0x00000001 | |
@@ -322,10 +349,10 @@ Contains a FILETIME
 | 0x00000008 | |
 |===
 
-== Shim flags ==
-*TODO describe*
+=== Shim flags
+[yellow-background]*TODO describe*
 
-[options="header"]
+[cols="1,1,5",options="header"]
 |===
 | Value | Identifier | Description
 | 0x00000001 | | Unknown (Has data?)
@@ -334,9 +361,9 @@ Contains a FILETIME
 | 0x00001000 | |
 |===
 
-== Data ==
-*TODO describe*
+=== Data
+[yellow-background]*TODO describe*
 
-= External Links =
+== External Links
 * https://dl.mandiant.com/EE/library/Whitepaper_ShimCacheParser.pdf[Leveraging the Application Compatibility Cache in Forensic Investigations], by Andrew Davis, 2012
 
