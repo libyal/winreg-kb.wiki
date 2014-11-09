@@ -1,12 +1,11 @@
 *NOTE this page largely contains some notes for now*
 
-= 7-Zip keys =
+== 7-Zip keys
 The 7-Zip uses the following Windows Registry key to store various user specific information.
 
-[source]
-----
+....
 HKEY_CURRENT_USER\Software\7-Zip
-----
+....
 
 Sub keys:
 [options="header"]
@@ -22,7 +21,7 @@ Values:
 | Lang | | Language identifier in the form: "en-us" or "-" if empty.
 |===
 
-== 7-Zip FM sub key ==
+=== 7-Zip FM sub key
 
 Sub keys:
 [options="header"]
@@ -45,7 +44,7 @@ Contains an UTF-16 little-endian encoded string
 | Position | |
 |===
 
-== 7-Zip FM Columns sub key ==
+=== 7-Zip FM Columns sub key
 
 [options="header"]
 |===
