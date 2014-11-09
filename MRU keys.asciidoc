@@ -26,34 +26,40 @@ The value name corresponds to a string value in the MRUList value. E.g. a MRULis
 |===
 
 ==== String MRUList values
-The following keys with a MRUList value contain %ALPHA% values that consists of an UTF-16 little-endian formatted string with an end-of-string character.
+The following keys with a MRUList value contain %ALPHA% values that consists of 
+an UTF-16 little-endian formatted string with an end-of-string character.
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedMRU | 2000, XP |
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSaveMRU\%EXTENSION% | 2000, XP | +
+| ComDlg32\LastVisitedMRU | 2000, XP |
+| ComDlg32\OpenSaveMRU\%EXTENSION% | 2000, XP | +
 Where %EXTENSION% is a file extension like "exe" or "*"
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Doc Find Spec MRU | | Most recently used "Find Files" commands
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\%EXTENSION%\OpenWithList | 2000, XP, Vista | Most recently used "Open With" commands +
+| Doc Find Spec MRU | | Most recently used "Find Files" commands
+| FileExts\%EXTENSION%\OpenWithList | 2000, XP, Vista | Most recently used "Open With" commands +
 Where %EXTENSION% is a file extension like ".exe"
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FindComputerMRU | | Most recently used "Find Computer" commands
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Map Network Drive MRU | XP | Most recently used mapped network drives
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\PrnPortsMRU | | Most recently used printer ports
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs | 2000, XP |
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs\%EXTENSION% | 2000, XP | +
+| FindComputerMRU | | Most recently used "Find Computer" commands
+| Map Network Drive MRU | XP | Most recently used mapped network drives
+| PrnPortsMRU | | Most recently used printer ports
+| RecentDocs | 2000, XP |
+| RecentDocs\%EXTENSION% | 2000, XP | +
 Where %EXTENSION% is a file extension like ".exe" or "Folder"
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU | NT4, 2000, XP, Vista | Most recently used "Run" commands
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery | |
+| RunMRU | NT4, 2000, XP, Vista | Most recently used "Run" commands
+| WordWheelQuery | |
 |===
 
 ==== Shell Item List MRUList values
-The following keys with a MRUList value contain %ALPHA% values that consists of a Shell Item List.
+The following keys with a MRUList value contain %ALPHA% values that consists of 
+a Shell Item List.
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\DesktopStreamMRU | NT4 | How icons are arranged on the desktop. +
+| DesktopStreamMRU | NT4 | How icons are arranged on the desktop. +
 Although the key is present on later versions of Windows it does not seem to be used anymore.
 |===
 
@@ -73,17 +79,22 @@ The value name corresponds to a 4-byte numeric value in the MRUListEx value. E.g
 The value data of the numeric value depends on the sub key.
 
 ==== String MRUListEx values
-The following keys with a MRUListEx value contain %NUMERIC% values that consists of an UTF-16 little-endian formatted string with an end-of-string character.
+The following keys with a MRUListEx value contain %NUMERIC% values that 
+consists of an UTF-16 little-endian formatted string with an end-of-string 
+character.
 
 ==== Shell Item List MRUListEx values
-The following keys with a MRUListEx value contain %NUMERIC% values that consists of a Shell Item List.
+The following keys with a MRUListEx value contain %NUMERIC% values that 
+consists of a Shell Item List.
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU\%EXTENSION% | Vista | +
+| ComDlg32\OpenSavePidlMRU\%EXTENSION% | Vista | +
 Where %EXTENSION% is a file extension like "exe" or "*"
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\StreamMRU | 2000, XP |
+| StreamMRU | 2000, XP |
 |===
 
 ==== String and Shell Item MRUListEx values
@@ -97,15 +108,19 @@ The following keys with a MRUListEx value contain %NUMERIC% values that consists
 The Shell Item is empty if not set.
 |===
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs | Vista |
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs\%EXTENSION% | Vista | Where %EXTENSION% is a file extension like .exe or Folder
+| RecentDocs | Vista |
+| RecentDocs\%EXTENSION% | Vista | Where %EXTENSION% is a file extension like .exe or Folder
 |===
 
 ==== String and Shell Item List MRUListEx values
-The following keys with a MRUListEx value contain %NUMERIC% values that consists of a String and Shell Item List. The String and Shell Item List is variable of size and consists of:
+The following keys with a MRUListEx value contain %NUMERIC% values that 
+consists of a String and Shell Item List. The String and Shell Item List is 
+variable of size and consists of:
 
 [cols="1,1,1,5",options="header"]
 |===
@@ -115,10 +130,12 @@ The following keys with a MRUListEx value contain %NUMERIC% values that consists
 The first Shell Item is empty if not set.
 |===
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU | Vista, 7 | 
+| ComDlg32\LastVisitedPidlMRU | Vista, 7 | 
 |===
 
 === BagMRU key
@@ -199,10 +216,12 @@ This key contains various values:
 == [yellow-background]*TODO*
 === Wallpaper MRU key MRUListEx value
 
-[options="header"]
+Sub keys of: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\`
+
+[cols="3,1,3",options="header"]
 |===
 | Registry key | Windows version | Description
-| HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Wallpaper\MRU | XP, 2003 | Most recently used wallpapers
+| Wallpaper\MRU | XP, 2003 | Most recently used wallpapers
 |===
 
 ....
