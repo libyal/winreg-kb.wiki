@@ -1,17 +1,16 @@
-*TODO*
+*NOTE this page largely contains some notes for now*
 
-= Class Identifier (CLSID) key =
+== Class Identifier (CLSID) key
 The Class Identifier (CLSID) key can be found in:
 
-[source]
-----
+....
 HKEY_CLASSES_ROOT\CLSID\{%GUID%}
 HKEY_CLASSES_ROOT\Wow6432Node\CLSID\{%GUID%}
-----
+....
 
 Sub keys:
 
-[options="header"]
+[cols="1,5",options="header"]
 |===
 | Name | Description
 | AuxUserType | Application's short display name and names
@@ -31,11 +30,13 @@ Sub keys:
 | Verb | Application verbs
 |===
 
-MSDN definex DefaultIcon as a REG_SZ value but in Windows XP it seems to be a key where the icon resource identifier is stored in the default value of the key.
+MSDN defines DefaultIcon as a REG_SZ value but in Windows XP it seems to be a 
+key where the icon resource identifier is stored in the default value of the 
+key.
 
 Values:
 
-[options="header"]
+[cols="1,1,5",options="header"]
 |===
 | Value | Data type | Description
 | AppID | REG_SZ | Associated application identifier +
@@ -51,10 +52,10 @@ Contains a string in the form: "Program.Component"
 Contains a resource identifier
 | TreatAs | REG_SZ | Identifier of class that can emulate the current class
 | Version | REG_SZ | version number
-| VersionIndependentProgID  | REG_SZ | Version independent associated program identifier
+| VersionIndependentProgID | REG_SZ | Version independent associated program identifier
 |===
 
-= Details =
+== External Links
 * http://msdn.microsoft.com/en-us/library/windows/desktop/ms691424(v=vs.85).aspx[MSDN: CLSID Key]
 * http://msdn.microsoft.com/en-us/library/windows/desktop/ms678473(v=vs.85).aspx[MSDN: ProxyStubClsid]
 

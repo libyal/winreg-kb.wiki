@@ -1,15 +1,18 @@
-The Windows Registry contains various Most Recently Updated (MRU) keys, both used by Windows or specific applications. This page largely focuses on the MRU keys used by Windows and its various sub systems, see the application specific pages for more information on those.
+The Windows Registry contains various Most Recently Updated (MRU) keys, both 
+used by Windows or specific applications. This page largely focuses on the MRU 
+keys used by Windows and its various sub systems, see the application specific 
+pages for more information on those.
 
-*TODO work in progress*
+[yellow-background]*TODO work in progress*
 
-= Most recently updated (MRU) keys
+== Most recently updated (MRU) keys
 There are multiple variants of Most recently updated (MRU) keys, like:
 
 * Keys with a MRUList value
 * Keys with a MRUListEx value
 * BagMRU key
 
-== Keys with a MRUList value
+=== Keys with a MRUList value
 Values:
 
 [cols="1,1,5",options="header"]
@@ -22,7 +25,7 @@ The first value represents the most recently updated item, the second the second
 The value name corresponds to a string value in the MRUList value. E.g. a MRUList value of "a" (0x0061) corresponds to the value "a".
 |===
 
-=== String MRUList values
+==== String MRUList values
 The following keys with a MRUList value contain %ALPHA% values that consists of an UTF-16 little-endian formatted string with an end-of-string character.
 
 [options="header"]
@@ -44,7 +47,7 @@ Where %EXTENSION% is a file extension like ".exe" or "Folder"
 | HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery | |
 |===
 
-=== Shell Item List MRUList values
+==== Shell Item List MRUList values
 The following keys with a MRUList value contain %ALPHA% values that consists of a Shell Item List.
 
 [options="header"]
@@ -54,7 +57,7 @@ The following keys with a MRUList value contain %ALPHA% values that consists of 
 Although the key is present on later versions of Windows it does not seem to be used anymore.
 |===
 
-== Keys with a MRUListEx value
+=== Keys with a MRUListEx value
 Values:
 
 [cols="1,1,5",options="header"]
@@ -69,10 +72,10 @@ The value name corresponds to a 4-byte numeric value in the MRUListEx value. E.g
 
 The value data of the numeric value depends on the sub key.
 
-=== String MRUListEx values
+==== String MRUListEx values
 The following keys with a MRUListEx value contain %NUMERIC% values that consists of an UTF-16 little-endian formatted string with an end-of-string character.
 
-=== Shell Item List MRUListEx values
+==== Shell Item List MRUListEx values
 The following keys with a MRUListEx value contain %NUMERIC% values that consists of a Shell Item List.
 
 [options="header"]
@@ -83,7 +86,7 @@ Where %EXTENSION% is a file extension like "exe" or "*"
 | HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\StreamMRU | 2000, XP |
 |===
 
-=== String and Shell Item MRUListEx values
+==== String and Shell Item MRUListEx values
 The following keys with a MRUListEx value contain %NUMERIC% values that consists of a String and Shell Item. The String and Shell Item is variable of size and consists of:
 
 [cols="1,1,1,5",options="header"]
@@ -101,7 +104,7 @@ The Shell Item is empty if not set.
 | HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs\%EXTENSION% | Vista | Where %EXTENSION% is a file extension like .exe or Folder
 |===
 
-=== String and Shell Item List MRUListEx values
+==== String and Shell Item List MRUListEx values
 The following keys with a MRUListEx value contain %NUMERIC% values that consists of a String and Shell Item List. The String and Shell Item List is variable of size and consists of:
 
 [cols="1,1,1,5",options="header"]
@@ -118,7 +121,7 @@ The first Shell Item is empty if not set.
 | HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU | Vista, 7 | 
 |===
 
-== BagMRU key
+=== BagMRU key
 The values in the BagMRU and sub keys are also referred to as "shellbags".
 
 BagMRU keys as of XP (stored in NTUSER.DAT)
@@ -156,7 +159,7 @@ The value name corresponds to a 4-byte numeric value in the MRUListEx value. E.g
 Contains a shell item
 |===
 
-== Bag number shell sub key
+=== Bag number shell sub key
 The numbered sub keys of the Bags key have a Shell sub key e.g.
 
 ....
@@ -193,8 +196,8 @@ This key contains various values:
 | WFlags | |
 |===
 
-= TODO
-== Wallpaper MRU key MRUListEx value
+== [yellow-background]*TODO*
+=== Wallpaper MRU key MRUListEx value
 
 [options="header"]
 |===
@@ -239,7 +242,7 @@ This key contains various values:
 00000210  00 60 a9 0f c6 f2 c2 01                           |.`......|
 ....
 
-== MSDN WebBrowser MRU
+=== MSDN WebBrowser MRU
 
 ....
 HKEY_CURRENT_USER\Software\Microsoft\MSDN\9.0\WebBrowser\MRU\
@@ -251,14 +254,14 @@ HKEY_CURRENT_USER\Software\Microsoft\MSDN\9.0\WebBrowser\MRU\
 | %NUMERIC% | REG_SZ | Where %NUMERIC% is a string in the form: "[0-9]+"
 |===
 
-== TODO
+=== [yellow-background]*TODO*
 MRUList
 
 ....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MRU
 ....
 
-*TODO: Describe BagMRU separately*
+[yellow-background]*TODO: Describe BagMRU separately*
 
 MRUListEx, Vista
 
@@ -286,11 +289,11 @@ HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\Fi
 
 Contains an UTF-16 little-endian formatted string.
 
-= Also See
+== Also See
 * https://github.com/libyal/winreg-kb/wiki/7Zip-keys[7-Zip keys]
 * https://github.com/libyal/winreg-kb/wiki/Microsoft-Office-keys[Microsoft Office keys]
 
-= External Links
+== External Links
 * http://support.microsoft.com/kb/142298[kb142298]
 * http://support.microsoft.com/kb/813711[kb813711]
 * https://googledrive.com/host/0B3fBvzttpiiSajVqblZQT3FYZzg/Windows%20Shell%20Item%20format.pdf[Windows Shell Item format specification]
