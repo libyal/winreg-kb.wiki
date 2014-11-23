@@ -25,9 +25,7 @@ Normally there are multiple Control Set keys according to
 http://support.microsoft.com/kb/100010[kb100010] the role each of the Control 
 Set keys can be different:
 ....
-ControlSet001 may be the last control set you booted with, while 
-ControlSet002 could be what is known as the last known good control set, or 
-the control set that last successfully booted Windows.
+ControlSet001 may be the last control set you booted with, while ControlSet002 could be what is known as the last known good control set, or the control set that last successfully booted Windows.
 ....
 
 These roles are defined by the other values in the Select key:
