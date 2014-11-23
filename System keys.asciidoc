@@ -25,7 +25,9 @@ Normally there are multiple Control Set keys according to
 http://support.microsoft.com/kb/100010[kb100010] the role each of the Control 
 Set keys can be different:
 ....
-ControlSet001 may be the last control set you booted with, while ControlSet002 could be what is known as the last known good control set, or the control set that last successfully booted Windows.
+ControlSet001 may be the last control set you booted with, while ControlSet002 
+could be what is known as the last known good control set, or the control set 
+that last successfully booted Windows.
 ....
 
 These roles are defined by the other values in the Select key:
@@ -144,7 +146,8 @@ description-string=commandline
 ....
 
 According to http://msdn.microsoft.com/en-us/library/aa376977(v=vs.85).aspx[MSDN]:
-....
+[quote]
+____
 By default, the value of a RunOnce key is deleted before the command line is 
 run. You can prefix a RunOnce value name with an exclamation point (!) to defer 
 deletion of the value until after the command runs. Without the exclamation 
@@ -154,7 +157,7 @@ asked to run the next time you start the computer.
 By default, these keys are ignored when the computer is started in Safe Mode. 
 The value name of RunOnce keys can be prefixed with an asterisk (*) to force 
 the program to run even in Safe mode.
-....
+____
 
 *TODO what about*
 ....
