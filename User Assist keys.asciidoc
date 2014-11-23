@@ -74,14 +74,19 @@ Values:
 | %NAME% | REG_SZ | Where %NAME% is obfuscated using a technique described below.
 |===
 
-| *Windows Versions* | *Obfuscation technique*
+[cols="1,5",options="header"]
+|===
+| Windows Versions | Obfuscation technique
 | 2000, XP, 2003, Vista, 2008 (R2?), 7, 8 | ROT-13 of character values in the ASCII `[A-Za-z]` range. +
 Values outside of this range e.g. `[0-9]` and values outside the basic ASCII range (>= 0x80) are not obfuscated.
 | 7 beta | Vigenère cipher with key: BWHQNKTEZYFSLMRGXADUJOPIVC
+|===
 
 ==== Names
 
-| *Value* | *Description*
+[cols="1,5",options="header"]
+|===
+| Value | Description
 | UEME_CTLSESSION | Session identifier
 | UEME_CTLCUACount |
 | UEME_RUNCPL | Executed control applets (.cpl)
@@ -92,6 +97,7 @@ Values outside of this range e.g. `[0-9]` and values outside the basic ASCII ran
 | UEME_UIQCUT | Programs started via a Quick Launch menu shortcut
 | UEME_UISCUT | Programs started via a Desktop shortcut
 | UEME_UITOOLBAR | Programs started via Windows Explorer Toolbar buttons
+|===
 
 ==== Obfuscated Name value data - version 3
 Version 3 is used by Windows 2000, XP, 2003 and Vista.
