@@ -176,8 +176,17 @@ The value name corresponds to a 4-byte numeric value in the MRUListEx value. E.g
 Contains a shell item
 |===
 
+=== Bag number desktop sub key
+The numbered sub keys of the Bags key can have a Desktop sub key e.g.
+
+....
+HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Bags\1\Desktop
+....
+
+**TODO**
+
 === Bag number shell sub key
-The numbered sub keys of the Bags key have a Shell sub key e.g.
+The numbered sub keys of the Bags key can have a Shell sub key e.g.
 
 ....
 HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Bags\1\Shell
