@@ -9,5 +9,5 @@ Dependencies:
 * [pyregf](https://github.com/libyal/libregf/); Python-bindings to access the Windows NT Registry File (REGF) format
 
 Also see:
-* [libcreg](https://code.google.com/p/libcreg/); library and tools to access the Windows 9x/Me Registry File (CREG) format
-* [libregf](https://code.google.com/p/libregf/); library and tools to access the Windows NT Registry File (REGF) format
+* [libcreg](https://github.com/libyal/libcreg/); library and tools to access the Windows 9x/Me Registry File (CREG) format
+* [libregf](https://github.com/libyal/libregf/); library and tools to access the Windows NT Registry File (REGF) format
