@@ -2,7 +2,9 @@ winreg-kb is a project dedicated to various Windows Registry resources initially
 
 **Note that this a continuous work in progress**
 
-The source repository contains several scripts to retrieve specific information from Registry files. Note that these scripts are intended as quick-and-dirty solutions for format analysis and currently only the REGF Registry file format is supported.
+Format documentation can be found in the [documentation](https://github.com/libyal/winreg-kb/tree/master/documentation) directory of the source repository.
+
+The source repository also contains several scripts to retrieve specific information from Registry files. Note that these scripts are intended as quick-and-dirty solutions for format analysis and currently only the REGF Registry file format is supported.
 
 Dependencies:
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
