@@ -8,6 +8,7 @@ The source repository also contains several scripts to retrieve specific informa
 
 Dependencies:
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
+* [dfWinReg](https://github.com/log2timeline/dfwinreg); Digital Forensics Windows Registry
 * [pyregf](https://github.com/libyal/libregf/); Python-bindings to access the Windows NT Registry File (REGF) format
 
 Also see:
