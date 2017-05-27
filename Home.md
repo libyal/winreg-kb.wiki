@@ -10,7 +10,7 @@ The source repository also contains several scripts to retrieve specific informa
 
 [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-[![Build Status](https://travis-ci.org/libyal/winreg-kb.svg)](https://travis-ci.org/libyal/winreg-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![Coverage Status](https://coveralls.io/repos/github/libyal/winreg-kb/badge.svg?branch=master)](https://coveralls.io/github/libyal/winreg-kb?branch=master) | [![PyPI version](https://badge.fury.io/py/winreg-kb.svg)](https://badge.fury.io/py/winreg-kb)
+[![Build Status](https://travis-ci.org/libyal/winreg-kb.svg)](https://travis-ci.org/libyal/winreg-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![Coverage Status](https://coveralls.io/repos/github/libyal/winreg-kb/badge.svg?branch=master)](https://coveralls.io/github/libyal/winreg-kb?branch=master) | [![PyPI version](https://badge.fury.io/py/winregrc.svg)](https://badge.fury.io/py/winregrc)
 
 ### Dependencies
 
