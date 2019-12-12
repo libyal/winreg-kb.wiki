@@ -8,9 +8,9 @@ Format documentation can be found in the [documentation](https://github.com/liby
 
 ### Project status
 
-[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+[Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-[![Build Status](https://travis-ci.org/libyal/winreg-kb.svg)](https://travis-ci.org/libyal/winreg-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![codecov](https://codecov.io/gh/libyal/winreg-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winreg-kb) | [![PyPI version](https://badge.fury.io/py/winregrc.svg)](https://badge.fury.io/py/winregrc)
+[![Build Status](https://travis-ci.com/libyal/winreg-kb.svg)](https://travis-ci.com/libyal/winreg-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![codecov](https://codecov.io/gh/libyal/winreg-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winreg-kb) | [![PyPI version](https://badge.fury.io/py/winregrc.svg)](https://badge.fury.io/py/winregrc)
 
 ### Dependencies
 
