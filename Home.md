@@ -16,7 +16,7 @@ Format documentation can be found in the [documentation](https://github.com/liby
 
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
 * [dfWinReg](https://github.com/log2timeline/dfwinreg); Digital Forensics Windows Registry
-* [pycreg](https://github.com/libyal/libcreg/); Python-bindings to access the Windows (x/Me Registry File (CREG) format
+* [pycreg](https://github.com/libyal/libcreg/); Python-bindings to access the Windows 9x/Me Registry File (CREG) format
 * [pyregf](https://github.com/libyal/libregf/); Python-bindings to access the Windows NT Registry File (REGF) format
 
 ### Also see
