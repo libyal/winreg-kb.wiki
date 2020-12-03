@@ -1,10 +1,12 @@
 winreg-kb is a project to build a Windows Registry Knowledge Base.
 
-winregrc is a Python module part of winreg-kb to allow reuse of Windows Registry Resources.
+This project is a continuation of the libcreg and libregf application specific Windows Registry keys and values documentation.
 
 **Note that this a continuous work in progress**
 
-Format documentation can be found in the [documentation](https://github.com/libyal/winreg-kb/tree/master/documentation) directory of the source repository.
+Format documentation can be found on [Read the Docs](https://winreg-kb.readthedocs.io/en/latest/)
+
+winregrc is a Python module part of winreg-kb to allow reuse of Windows Registry Resources.
 
 ### Project status
 
