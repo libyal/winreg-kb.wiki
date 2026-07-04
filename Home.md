@@ -8,9 +8,9 @@ winregrc is a Python module part of winreg-kb to allow reuse of Windows Registry
 
 ### Project status
 
-[Github Actions](https://github.com/libyal/winreg-kb/actions) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | ---
-![test_docker](https://github.com/libyal/winreg-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![codecov](https://codecov.io/gh/libyal/winreg-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winreg-kb) | [![PyPI version](https://badge.fury.io/py/winregrc.svg)](https://badge.fury.io/py/winregrc)
+[Github Actions](https://github.com/libyal/winreg-kb/actions) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | ---
+![test_docker](https://github.com/libyal/winreg-kb/workflows/test_docker/badge.svg) | [![codecov](https://codecov.io/gh/libyal/winreg-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winreg-kb) | [![PyPI version](https://badge.fury.io/py/winregrc.svg)](https://badge.fury.io/py/winregrc)
 
 ### Dependencies
 
